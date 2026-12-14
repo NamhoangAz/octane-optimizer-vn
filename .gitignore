@@ -1,0 +1,9 @@
+# exe phat hanh qua Releases, khong commit vao git
+*.exe
+octane.cracked.exe
+deps/
+work/
+*.log
+
+# script da sinh report
+CRACK_REPORT_local.md
