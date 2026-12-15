@@ -14,7 +14,7 @@ param([switch]$NoTakeover)
 $ErrorActionPreference = 'Stop'
 $AppName     = 'Octane Optimizer'
 $SeedSha     = '978e1bd68684667aefcd2d79e3e61a96fd77d7b196ec93f0afa32ac6e40b6d1b'
-$PatcherSha  = 'b89321d81e834aceeca17232d266db94e63d2082271986148bcf2951fbce4cb3'
+$PatcherSha  = '8cb0e6568977a59316530e0eec252cf04b9b912a4a270ad094f7f7cb09543340'
 $SeedName    = 'octane.cracked.exe'
 $PatcherName = 'OctanePatch.exe'
 $Here        = Split-Path -Parent $MyInvocation.MyCommand.Path

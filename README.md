@@ -71,7 +71,7 @@ OctanePatch.exe --watch           # trực chiến: bản mới rơi vào là v�
 
 ```
 978e1bd68684667aefcd2d79e3e61a96fd77d7b196ec93f0afa32ac6e40b6d1b  octane.cracked.exe   19.961.344 B
-b89321d81e834aceeca17232d266db94e63d2082271986148bcf2951fbce4cb3  OctanePatch.exe       6.070.487 B
+8cb0e6568977a59316530e0eec252cf04b9b912a4a270ad094f7f7cb09543340  OctanePatch.exe       6.069.705 B
 ```
 
 File đã vá cho 1.30.1 trùng khớp từng byte với bản build bằng `repatch.py` trong workspace.
